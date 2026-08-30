@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Muskan Sonar 👋
 
-<!--
-**Muskansonar/Muskansonar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma CSE Student
 
-Here are some ideas to get you started:
+## 💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Diploma student in Computer Science and Engineering, interested in software development and technology.
+
+I am currently learning programming and building beginner-friendly projects to improve my coding and problem-solving skills.
+
+## 🛠️ Skills
+
+- C
+- C++
+- Python
+- HTML
+- Object-Oriented Programming (OOP)
+
+## 🚀 Projects
+
+### Student Management System
+A console-based Student Management System developed using C++.
+
+**Features:**
+- Add student
+- Display students
+- Search student
+- Update student
+- Delete student
+
+## 🌱 Currently Learning
+
+- Data Structures & Algorithms
+- Java
+- Web Development
+- Git & GitHub
+
+## 🎯 Goal
+
+To improve my programming skills and gain practical experience through projects and internships.
+
+---
+
+⭐ Thanks for visiting my profile!
